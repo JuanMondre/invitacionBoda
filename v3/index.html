@@ -3,11 +3,11 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Aldana &amp; Juan · Nos casamos · 15 de noviembre de 2027</title>
-<meta name="description" content="Aldana y Juan se casan el 15 de noviembre de 2027 en Estancia Los Álamos. Confirmá tu asistencia y encontrá toda la información.">
+<title>Aldana &amp; Juan · Nos casamos · 9 de octubre de 2027</title>
+<meta name="description" content="Aldana y Juan se casan el 9 de octubre de 2027 en Tierras Negras. Confirmá tu asistencia y encontrá toda la información.">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Aldana &amp; Juan · Nos casamos">
-<meta property="og:description" content="15 de noviembre de 2027 · Estancia Los Álamos. Queremos compartir este día con vos.">
+<meta property="og:description" content="9 de octubre de 2027 · Tierras Negras. Queremos compartir este día con vos.">
 <meta property="og:image" content="https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1200&h=630&q=70">
 <meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
 <meta name="twitter:card" content="summary_large_image">
@@ -18,15 +18,26 @@
 </head>
 <body>
 
+<!-- SOBRE DE APERTURA -->
+<div id="sobre" role="dialog" aria-label="Invitación de boda">
+  <button class="env" id="abrir" type="button" aria-label="Abrir invitación">
+    <span class="e-back"></span>
+    <span class="e-pocket"></span>
+    <span class="e-flap"></span>
+    <span class="e-seal" data-f="iniciales">A &amp; J</span>
+  </button>
+  <p class="e-hint">Tocá el sobre para abrirlo</p>
+</div>
+
 <nav id="nav">
   <a class="logo" href="#inicio" data-f="iniciales">A &amp; J</a>
   <ul class="menu">
-    <li><a href="#historia">Nuestra historia</a></li><li><a href="#evento">El gran día</a></li><li><a href="#galeria">Galería</a></li><li><a href="#info">Información</a></li><li><a href="#rsvp">RSVP</a></li>
+    <li><a href="#evento">El gran día</a></li><li><a href="#galeria">Galería</a></li><li><a href="#info">Información</a></li><li><a href="#rsvp">RSVP</a></li><li><a href="#musica">Música</a></li>
   </ul>
   <button class="burger" aria-label="Abrir menú" aria-expanded="false"><span></span><span></span><span></span></button>
 </nav>
 <div class="drawer" id="drawer">
-  <a href="#historia">Nuestra historia</a><a href="#evento">El gran día</a><a href="#galeria">Galería</a><a href="#info">Información</a><a href="#rsvp">RSVP</a>
+  <a href="#evento">El gran día</a><a href="#galeria">Galería</a><a href="#info">Información</a><a href="#rsvp">RSVP</a><a href="#musica">Música</a>
 </div>
 
 <header class="hero" id="inicio">
@@ -34,19 +45,20 @@
   <div class="c">
     <p class="script">Nos casamos</p>
     <h1><span data-f="n1">Aldana</span> <i>&amp;</i> <span data-f="n2">Juan</span></h1>
-    <p class="date" data-f="fechaLarga">9 de Octubre de 2027</p>
+    <p class="date" data-f="fechaLarga">9 de octubre de 2027</p>
     <p class="q">Queremos compartir este día tan especial con ustedes.</p>
-    <a class="btn light" href="#historia">Descubrir nuestra boda</a>
+    <a class="btn light" href="#fecha">Descubrir nuestra boda</a>
   </div>
   <span class="scroll" aria-hidden="true"></span>
 </header>
+
 <!--
 <section class="sec" id="historia"><div class="wrap two">
   <div class="photo rv"><img data-img="historia" alt="Aldana y Juan" loading="lazy"></div>
   <div class="rv">
-    <p class="script">¿ Cómo empezó todo ?</p>
+    <p class="script">¿Cómo empezó todo?</p>
     <h2>Nuestra Historia</h2>
-    <p class="lead">Nos cruzamos una tarde cualquiera, entre amigos en común, y desde esa primera charla ya no hubo vuelta atrás. Entre mates, viajes y domingos largos fuimos armando un lugar que se parece a casa. Hoy queremos celebrar ese camino con las personas que lo hicieron más lindo. <em>(Texto de ejemplo: reemplazalo por el de ustedes.)</em></p>
+    <p class="lead">Texto de ejemplo: reemplazalo por el de ustedes.</p>
     <ul class="hitos">
       <li><b>El primer encuentro</b><span>Una charla que se alargó hasta que cerraron el lugar.</span></li>
       <li><b>Nuestro primer viaje</b><span>Mochilas, mapas mal doblados y muchas risas.</span></li>
@@ -55,11 +67,12 @@
   </div>
 </div></section>
 -->
+
 <section class="sec count" id="fecha"><div class="wrap rv">
-  <p class="script">Guardá la fecha</p>
-  <h2>Falta muy poco</h2>
+  <p class="script">Save the date</p>
+  <h2>Reserva la fecha</h2>
   <div class="cd" aria-live="off"><div><b id="d">0</b><small>días</small></div><div><b id="h">0</b><small>horas</small></div><div><b id="m">0</b><small>minutos</small></div><div><b id="s">0</b><small>segundos</small></div></div>
-  <p class="fecha" data-f="fechaLarga">9 de Octubre de 2027</p>
+  <p class="fecha" data-f="fechaLarga">9 de octubre de 2027</p>
   <button class="btn light" id="ics">Agregar al calendario</button>
 </div></section>
 
@@ -69,7 +82,7 @@
   <div class="grid c2">
     <article class="card rv">
       <svg viewBox="0 0 48 48"><path d="M24 4v10M19 9h10M10 44V24l14-10 14 10v20zM20 44V32a4 4 0 018 0v12"/></svg>
-      <h3>Ceremonia</h3><div class="h"><span data-f="cerLugar">Parroquia María Madre de Dios</span> · <span data-f="cerHora">20:00</span> hs</div>
+      <h3>Ceremonia</h3><div class="h"><span data-f="cerLugar">Pqa. María Madre de Dios</span> · <span data-f="cerHora">20:00</span>hs</div>
       <p data-f="cerDir">Esquina de Av. Paula Albarracín de Sarmiento y Dorrego (Barrio Aramburu)</p><a class="btn" data-map="cer" target="_blank" rel="noopener">Ver ubicación</a>
     </article>
     <article class="card rv">
@@ -81,13 +94,13 @@
 </div></section>
 
 <section class="sec champ" id="cronograma"><div class="wrap center">
-  <p class="script">Paso a Paso</p><h2>Cronograma</h2>
+  <p class="script">Paso a paso</p><h2>Cronograma</h2>
   <ol class="tl rv" id="tl"></ol>
 </div></section>
 
 <section class="sec" id="galeria"><div class="wrap center">
   <p class="script">Recuerdos</p>
-  <h2>Algunos momentos de nuestra historia</h2>
+  <h2>Algunos momentos de nuestra historia</h2> 
   <div class="mas" id="mas"></div>
 </div></section>
 <div class="lb" id="lb" role="dialog" aria-label="Foto ampliada"><button class="x" aria-label="Cerrar">×</button><button class="p" aria-label="Anterior">‹</button><img alt=""><button class="n" aria-label="Siguiente">›</button></div>
@@ -96,27 +109,25 @@
   <p class="script">¿Cómo vestirse?</p><h2>Dress Code</h2>
   <p class="dress-t">Estrictamente formal</p>
   <p class="lead">Queremos que se sientan cómodos y elegantes para compartir esta noche con nosotros.</p>
-</section>
+</div></section>
 
 <section class="sec white" id="tarjeta"><div class="wrap center">
-  <p class="script">Para que todo sea perfecto</p>
+  <!-- <p class="script">Para que todo sea perfecto</p> -->
   <h2>Valor de la tarjeta</h2>
   <p class="lead" id="tj-texto"></p>
   <div class="grid c2" id="tj-precios"></div>
-  <ul class="incluye" id="tj-incluye"></ul>
   <p class="nota" id="tj-nota"></p>
 </div></section>
 
 <section class="sec" id="regalos"><div class="wrap center">
   <p class="script">Con cariño</p><h2>Un regalo para nosotros</h2>
   <p class="lead">Lo más importante para nosotros es compartir este día con ustedes. Si desean hacernos un regalo, pueden encontrar algunas opciones aquí.</p>
-  <div class="grid c3" id="regalos-g"></div>
-</div>
-</section>
+  <div class="grid c1" id="regalos-g"></div>
+</div></section>
 
 <section class="sec champ" id="rsvp"><div class="wrap center">
   <p class="script">Te esperamos</p><h2>¿Nos acompañás?</h2>
-  <p class="lead">Confirmá tu asistencia antes del 01/08/2027</p>
+  <p class="lead">Confirmá tu asistencia antes del <span data-f="limite">1 de agosto de 2027</span>.</p>
   <form id="f" novalidate>
     <label>Nombre y apellido<input name="nombre" autocomplete="name" required><span class="err"></span></label>
     <fieldset><legend>¿Vas a asistir?</legend>
@@ -128,11 +139,27 @@
   <div class="ok" id="ok" role="status"><p class="script">¡Gracias!</p><h3>Tu respuesta está lista</h3><p id="okt" class="lead"></p></div>
 </div></section>
 
+<section class="sec white" id="musica"><div class="wrap center">
+  <p class="script">La fiesta también es tuya</p><h2>¿Qué tema no puede faltar?</h2>
+  <p class="lead">Dejanos la canción que te haga bailar y la sumamos a la lista de la noche.</p>
+  <form id="fm" novalidate>
+    <label>Nombre del tema<input name="tema"><span class="err"></span></label>
+    <label>Artista (opcional)<input name="artista"></label>
+    <span class="err" id="fm-err"></span>
+    <button class="btn solid" type="submit">Enviar mi tema</button>
+  </form>
+  <div class="ok" id="okm" role="status"><p class="script">¡Gracias!</p><h3>Tu tema está listo</h3>
+    <p class="lead" id="okm-t"></p>
+    <div class="btns"><a class="btn solid" id="okm-a" target="_blank" rel="noopener" hidden>Abrir WhatsApp</a><button class="btn" id="otro" type="button">Sugerir otro tema</button></div>
+  </div>
+  <div class="btns"><a class="btn" id="pl" target="_blank" rel="noopener" hidden>Ver la playlist</a></div>
+</div></section>
+
 <section class="sec" id="ubicacion"><div class="wrap center">
   <p class="script">Para no perderse</p><h2>¿Cómo llegar?</h2>
   <p class="lead"><b data-f="recLugar">Tierras Negras</b><br><span data-f="recDir">Calle 11 (a 300 metros al este de la Ruta Nacional 40)</span></p>
   <iframe class="map" src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d2798.928358996423!2d-68.5369493!3d-31.6651535!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x96813dfb453e249f%3A0x977157f2569e8dba!2sTierras%20Negras%20Rest%C3%B3!5e1!3m2!1ses!2sar!4v1793712161070!5m2!1ses!2sar" title="Mapa del lugar" style="border:0" allowfullscreen loading="lazy" referrerpolicy="strict-origin-when-cross-origin"></iframe>
-  <div class="btns"><a class="btn solid" data-map="rec" target="_blank" rel="noopener">Ver en Google Maps</a>
+  <div class="btns"><a class="btn solid" data-map="rec" target="_blank" rel="noopener">Ver en Google Maps</a></div>
 </div></section>
 
 <section class="sec champ" id="info"><div class="wrap center">
@@ -145,15 +172,17 @@
   <cite>— Antoine de Saint-Exupéry</cite>
   <h2 class="script" style="color:#E8D5A8;font-size:clamp(2.6rem,9vw,4rem)"><span data-f="n1">Aldana</span> &amp; <span data-f="n2">Juan</span></h2>
   <p>Gracias por ser parte de nuestra historia.</p>
+  <span data-f="fechaCorta">09 · 10 · 2027</span>
+  <div class="h" aria-hidden="true">♡</div>
 </section>
-
+<!-- 
 <footer>
   <b><span data-f="n1">Aldana</span> &amp; <span data-f="n2">Juan</span></b>
-  <span data-f="fechaCorta">15 · 11 · 2027</span>
+  <span data-f="fechaCorta">09 · 10 · 2027</span>
   <div class="h" aria-hidden="true">♡</div>
   <em>Con amor, <span data-f="n1">Aldana</span> &amp; <span data-f="n2">Juan</span></em>
 </footer>
-
+-->
 <script src="script.js"></script>
 </body>
 </html>
